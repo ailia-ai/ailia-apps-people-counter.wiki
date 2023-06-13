@@ -1,5 +1,9 @@
 # History
 
+- WIP 2023/06/13
+- - Support multiple categories for CLIP
+- - Implement person-attributes-recognition
+- - Implement footing tracking
 - 1.1.3 2023/05/11
 - - Added timestamp to csv
 - - Implement output image function
